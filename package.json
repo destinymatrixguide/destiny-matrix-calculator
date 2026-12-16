@@ -1,0 +1,32 @@
+{
+  "name": "destiny-matrix-calculator",
+  "version": "1.0.0",
+  "description": "Zero-dependency Matrix of Destiny (22 Major Arcana) calculator — computes Personal, Compatibility, and Child charts, Karmic Tail, Love & Money lines, 7 Chakras, and 0-79 year cycles.",
+  "type": "module",
+  "main": "./src/index.mjs",
+  "exports": {
+    ".": "./src/index.mjs",
+    "./arcana": "./data/arcana-22.json"
+  },
+  "bin": {
+    "destiny-matrix": "./bin/cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test tests/calculator.test.mjs"
+  },
+  "keywords": [
+    "destiny-matrix",
+    "matrix-of-destiny",
+    "numerology",
+    "tarot",
+    "major-arcana",
+    "karmic-tail",
+    "compatibility-matrix",
+    "calculator"
+  ],
+  "homepage": "https://destinymatrixguide.com",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
